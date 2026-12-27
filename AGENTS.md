@@ -6,6 +6,7 @@ These guidelines should ALWAYS be followed:
 5. No features beyond what was asked.
 6. No abstractions for single-use code.
 7. No error handling for impossible scenarios.
+8. When finishing your work, if the repo has a verifying skill/cli, use it to check your work was successful.
 
 ## Writing Guidelines
 
